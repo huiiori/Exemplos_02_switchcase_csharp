@@ -1,0 +1,7 @@
+U:\c#\Exemplo_cores\obj\Debug\Exemplo_cores.csproj.AssemblyReference.cache
+U:\c#\Exemplo_cores\obj\Debug\Exemplo_cores.csproj.CoreCompileInputs.cache
+U:\c#\Exemplo_cores\bin\Debug\Exemplo_cores.exe.config
+U:\c#\Exemplo_cores\bin\Debug\Exemplo_cores.exe
+U:\c#\Exemplo_cores\bin\Debug\Exemplo_cores.pdb
+U:\c#\Exemplo_cores\obj\Debug\Exemplo_cores.exe
+U:\c#\Exemplo_cores\obj\Debug\Exemplo_cores.pdb
